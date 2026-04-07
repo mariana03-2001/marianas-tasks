@@ -1,0 +1,30 @@
+[
+  {
+    "id": 2,
+    "descripcion": "Estudiar Python",
+    "completada": true
+  },
+  {
+    "id": 3,
+    "descripcion": "Llamar al médico",
+    "completada": false
+  },
+  {
+    "id": 4,
+    "descripcion": "Entregar informe",
+    "completada": false,
+    "fecha_limite": "2026-04-10"
+  },
+  {
+    "id": 5,
+    "descripcion": "Pagar factura",
+    "completada": false,
+    "fecha_limite": "2026-03-01"
+  },
+  {
+    "id": 6,
+    "descripcion": "Leer libro",
+    "completada": false,
+    "fecha_limite": null
+  }
+]

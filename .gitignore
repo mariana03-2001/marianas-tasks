@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# macOS
+.DS_Store
+
+# Variables de entorno / secretos
+.env
+.env.*
+
+# Streamlit local
+.streamlit/secrets.toml
